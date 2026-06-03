@@ -1,0 +1,4 @@
+interface:
+  display_name: "PoC Document Writer"
+  short_description: "Create practical PoC document sets"
+  default_prompt: "Use $poc-document-writer to create a complete PoC document package for my feature idea."
